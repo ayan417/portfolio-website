@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Ayan Hussain Shah | Web Developer, Graphic Designer &amp; Video Editor</title>
+  <meta name="description" content="Portfolio of Syed Ayan Hussain Shah — Web Developer, Graphic Designer and Video Editor based in Karachi, Pakistan. Explore projects, skills and services." />
+  <meta name="keywords" content="Syed Ayan Hussain Shah, Web Developer Karachi, Graphic Designer Pakistan, Video Editor, Frontend Developer Portfolio" />
+  <meta name="author" content="Syed Ayan Hussain Shah" />
+  <meta name="theme-color" content="#050505" />
+
+  <!-- Open Graph / Social preview -->
+  <meta property="og:title" content="Syed Ayan Hussain Shah — Portfolio" />
+  <meta property="og:description" content="Web Developer, Graphic Designer &amp; Video Editor from Karachi, Pakistan." />
+  <meta property="og:type" content="website" />
+
+  <!-- Preconnects for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+  <!-- Google Fonts: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon placeholder -->
+<!-- ================= FAVICON ================= -->
+
+<!-- Standard favicon -->
+<link rel="shortcut icon" href="./assects/icons/favicon.ico" type="image/x-icon">
+<link rel="icon" href="./assetcs/icons/favicon.ico" type="image/x-icon">
+
+<!-- PNG Favicons -->
+<link rel="icon" type="image/png" sizes="16x16" href="./assects/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./assects/icons/favicon-32x32.png">
+
+<!-- Apple -->
+<link rel="apple-touch-icon" sizes="180x180" href="./assects/icons/apple-touch-icon.png">
+
+<!-- Android -->
+<link rel="icon" type="image/png" sizes="192x192" href="./assects/icons/android-chrome-192x192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="./assects/icons/android-chrome-512x512.png">
+
+<meta name="theme-color" content="#050505">
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-logo">SA<span class="accent-text">.</span></span>
+      <div class="loader-bar"><span class="loader-progress"></span></div>
+    </div>
+  </div>
+
+  <!-- ============ CUSTOM CURSOR ============ -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- ============ SKIP LINK (ACCESSIBILITY) ============ -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#hero" class="logo">Syed<span class="accent-text">Ayan</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="nav-link active-link" data-nav>Home</a></li>
+        <li><a href="#about" class="nav-link" data-nav>About</a></li>
+        <li><a href="#skills" class="nav-link" data-nav>Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-nav>Experience</a></li>
+        <li><a href="#services" class="nav-link" data-nav>Services</a></li>
+        <li><a href="#portfolio" class="nav-link" data-nav>Portfolio</a></li>
+        <li><a href="#education" class="nav-link" data-nav>Education</a></li>
+        <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-small btn-primary nav-cta magnetic">Let's Talk</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="hero">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <!-- Floating shapes -->
+      <div class="floating-shapes" aria-hidden="true">
+        <span class="shape shape-1"></span>
+        <span class="shape shape-2"></span>
+        <span class="shape shape-3"></span>
+        <span class="shape shape-4"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow reveal-up"><span class="eyebrow-dot"></span>Available for freelance &amp; full-time work</p>
+
+          <h1 class="hero-title reveal-up" style="--delay:0.05s">
+            Hi, I'm <span class="gradient-text">Syed Ayan Hussain Shah</span>
+          </h1>
+
+          <p class="hero-role reveal-up" style="--delay:0.1s">
+            I craft <span class="typing-text" id="typingText"></span><span class="typing-cursor">|</span>
+          </p>
+
+          <p class="hero-desc reveal-up" style="--delay:0.15s">
+            Based in Karachi, Pakistan — I build responsive websites, design bold visuals, and edit videos that tell a story worth watching.
+          </p>
+
+          <div class="hero-actions reveal-up" style="--delay:0.2s">
+            <a href="#contact" class="btn btn-primary magnetic">
+              <span>Contact Me</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="assets/Syed-Ayan-Hussain-Shah-CV.pdf" download class="btn btn-outline magnetic">
+              <i class="fa-solid fa-download"></i> <span>Download CV</span>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal-up" style="--delay:0.25s">
+            <a href="https://github.com/ayan417" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="social-icon magnetic"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/syed-ayan-hussain-shah-092797372/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="social-icon magnetic"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-scale" style="--delay:0.2s">
+          <div class="orbit-ring orbit-ring-1" aria-hidden="true">
+            <span class="orbit-icon"><i class="fa-solid fa-code"></i></span>
+          </div>
+          <div class="orbit-ring orbit-ring-2" aria-hidden="true">
+            <span class="orbit-icon"><i class="fa-solid fa-pen-nib"></i></span>
+          </div>
+          <div class="orbit-ring orbit-ring-3" aria-hidden="true">
+            <span class="orbit-icon"><i class="fa-solid fa-clapperboard"></i></span>
+          </div>
+          <div class="profile-frame">
+            <img
+              src="assects/img/Untitled-1.png"
+              alt="Portrait of Syed Ayan Hussain Shah"
+              class="profile-img"
+              width="565" height="565"
+              loading="eager"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator magnetic" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal-left">
+          <div class="about-image-frame">
+            <img
+              src="assects/img/Untitled-1.png"
+              alt="Syed Ayan Hussain Shah"
+              loading="lazy"
+              width="565" height="565"
+            />
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-num">3+</span>
+            <span class="about-badge-label">Years of<br />Design &amp; Video Experience</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal-up">
+          <p class="section-eyebrow">About Me</p>
+          <h2 class="section-title">Building at the intersection of <span class="gradient-text">code &amp; creativity</span></h2>
+          <p class="about-text">
+            I'm a Computer Science student and aspiring Junior Front-End Developer from Karachi, Pakistan,
+            with 1.5 years of self-driven web development learning and current professional training in
+            Web &amp; App Development at Saylani Mass IT Training (SMIT). I'm skilled in HTML5, CSS3,
+            Bootstrap 5, responsive design, WordPress and basic JavaScript.
+          </p>
+          <p class="about-text">
+            Alongside that, I bring 3 years of practical experience in graphic design and video editing —
+            having worked with 10+ clients, edited 50+ videos, produced 20+ YouTube videos, and created
+            1,000+ images using Photoshop and AI-assisted workflows. I'm a quick learner, detail-oriented,
+            and eager to begin a professional career in web development.
+          </p>
+
+          <div class="about-info-grid">
+            <div class="about-info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">Karachi, Pakistan</span>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <span class="info-label">Education</span>
+                <span class="info-value">Web &amp; App Dev — SMIT</span>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-solid fa-briefcase"></i>
+              <div>
+                <span class="info-label">Focus</span>
+                <span class="info-value">Web · Design · Video</span>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-solid fa-language"></i>
+              <div>
+                <span class="info-label">Languages</span>
+                <span class="info-value">Urdu (Native), English (Intermediate)</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="assects/Syed-Ayan-Hussain-Shah-CV.pdf" download class="btn btn-primary magnetic">
+            <i class="fa-solid fa-download"></i> <span>Download Full CV</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="section-eyebrow">What I Know</p>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Tools</span></h2>
+          <p class="section-subtitle">A well-rounded toolkit spanning development, design and motion.</p>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-category reveal-up" style="--delay:0.05s">
+            <h3><i class="fa-solid fa-laptop-code"></i> Frontend</h3>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>HTML</span><span class="skill-percent">95%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>CSS</span><span class="skill-percent">90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>JavaScript (Basic)</span><span class="skill-percent">65%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Bootstrap 5</span><span class="skill-percent">85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>GitHub</span><span class="skill-percent">75%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up" style="--delay:0.1s">
+            <h3><i class="fa-solid fa-palette"></i> Design</h3>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Adobe Photoshop</span><span class="skill-percent">88%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Adobe Illustrator</span><span class="skill-percent">82%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Canva</span><span class="skill-percent">90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Figma (Basic)</span><span class="skill-percent">55%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="55"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up" style="--delay:0.15s">
+            <h3><i class="fa-solid fa-wordpress"></i> CMS</h3>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>WordPress</span><span class="skill-percent">85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Elementor</span><span class="skill-percent">88%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up" style="--delay:0.2s">
+            <h3><i class="fa-solid fa-film"></i> Video Editing</h3>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Premiere Pro</span><span class="skill-percent">85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Filmora</span><span class="skill-percent">90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>CapCut</span><span class="skill-percent">92%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>YouTube Editing</span><span class="skill-percent">90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="soft-skills reveal-up" style="--delay:0.25s">
+          <h3 class="soft-skills-title"><i class="fa-solid fa-people-arrows"></i> Soft Skills</h3>
+          <div class="soft-skills-tags">
+            <span class="soft-tag">Communication</span>
+            <span class="soft-tag">Problem Solving</span>
+            <span class="soft-tag">Time Management</span>
+            <span class="soft-tag">Teamwork</span>
+            <span class="soft-tag">Quick Learner</span>
+            <span class="soft-tag">AI Prompting</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE SECTION ============ -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="section-eyebrow">Where I've Worked</p>
+          <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+          <p class="section-subtitle">Freelance, project-based and self-driven work that's shaped my craft.</p>
+        </div>
+
+        <div class="timeline reveal-up">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-status">2023 — Present</span>
+              <h3>Freelance Graphic Designer &amp; Video Editor</h3>
+              <p class="timeline-org">Shah Visuals &amp; Independent Clients</p>
+              <ul class="service-list">
+                <li><i class="fa-solid fa-check"></i> Worked with 10+ clients on design and content projects</li>
+                <li><i class="fa-solid fa-check"></i> Edited 50+ videos including YouTube videos, Reels and promotional videos</li>
+                <li><i class="fa-solid fa-check"></i> Produced 20+ YouTube videos for digital and educational platforms</li>
+                <li><i class="fa-solid fa-check"></i> Created and manipulated 1,000+ images using Photoshop and AI-assisted tools</li>
+                <li><i class="fa-solid fa-check"></i> Supported 3 social media pages with visuals and daily posting when content was assigned</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-status">Project-Based</span>
+              <h3>Graphic Designer &amp; Video Editor</h3>
+              <p class="timeline-org">Learn to Reform</p>
+              <ul class="service-list">
+                <li><i class="fa-solid fa-check"></i> Designed educational posts, branding visuals and promotional creatives</li>
+                <li><i class="fa-solid fa-check"></i> Edited educational videos and short-form content</li>
+                <li><i class="fa-solid fa-check"></i> Turned learning concepts into clear and engaging visual content</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-status">2025 — Present</span>
+              <h3>Front-End Development Learner</h3>
+              <p class="timeline-org">Self-Learning &amp; SMIT</p>
+              <ul class="service-list">
+                <li><i class="fa-solid fa-check"></i> Built responsive landing pages and practice websites with HTML, CSS, Bootstrap and basic JavaScript</li>
+                <li><i class="fa-solid fa-check"></i> Focused on clean UI, mobile responsiveness and user-friendly layouts</li>
+                <li><i class="fa-solid fa-check"></i> Currently enrolled in the Web &amp; App Development programme at Saylani Mass IT Training</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES SECTION ============ -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="section-eyebrow">What I Offer</p>
+          <h2 class="section-title">Services Built Around <span class="gradient-text">Your Goals</span></h2>
+          <p class="section-subtitle">Three disciplines, one workflow — from concept to final delivery.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card tilt-card reveal-up" style="--delay:0.05s">
+            <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Web Development</h3>
+            <p>Responsive, fast and accessible websites built with clean semantic code — from landing pages to full business sites.</p>
+            <ul class="service-list">
+              <li><i class="fa-solid fa-check"></i> Responsive design</li>
+              <li><i class="fa-solid fa-check"></i> WordPress &amp; custom builds</li>
+              <li><i class="fa-solid fa-check"></i> Performance optimization</li>
+            </ul>
+          </article>
+
+          <article class="service-card tilt-card reveal-up" style="--delay:0.1s">
+            <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+            <h3>Graphic Design</h3>
+            <p>Brand identities, social media creatives and marketing visuals that make businesses stand out and stay memorable.</p>
+            <ul class="service-list">
+              <li><i class="fa-solid fa-check"></i> Logo &amp; brand identity</li>
+              <li><i class="fa-solid fa-check"></i> Social media kits</li>
+              <li><i class="fa-solid fa-check"></i> Print &amp; digital posters</li>
+            </ul>
+          </article>
+
+          <article class="service-card tilt-card reveal-up" style="--delay:0.15s">
+            <div class="service-icon"><i class="fa-solid fa-clapperboard"></i></div>
+            <h3>Video Editing</h3>
+            <p>Engaging short-form and long-form edits with clean cuts, motion graphics and color grading that keep viewers watching.</p>
+            <ul class="service-list">
+              <li><i class="fa-solid fa-check"></i> Reels &amp; short-form edits</li>
+              <li><i class="fa-solid fa-check"></i> Color grading</li>
+              <li><i class="fa-solid fa-check"></i> Motion titles &amp; transitions</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO SECTION ============ -->
+    <section class="portfolio section" id="portfolio">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="section-eyebrow">Selected Work</p>
+          <h2 class="section-title">My <span class="gradient-text">Portfolio</span></h2>
+          <p class="section-subtitle">A mix of development, design and video projects I've enjoyed building.</p>
+        </div>
+
+        <div class="portfolio-grid">
+
+          <article class="project-card tilt-card reveal-up" style="--delay:0.05s">
+            <div class="project-image">
+              <img src="https://placehold.co/600x420/111111/7c3aed?text=Portfolio+Website&font=poppins" alt="Personal portfolio website project preview" loading="lazy" width="600" height="420" />
+              <div class="project-overlay">
+                <a href="https://github.com/ayan417" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="GitHub repository of Personal Portfolio Website"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Web Development · In Progress</span>
+              <h3>Personal Portfolio Website</h3>
+              <p>Building a modern responsive portfolio website to showcase my skills and projects.</p>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card reveal-up" style="--delay:0.1s">
+            <div class="project-image">
+              <img src="https://placehold.co/600x420/111111/00E5FF?text=Responsive+Landing+Page&font=poppins" alt="Responsive landing page project preview" loading="lazy" width="600" height="420" />
+              <div class="project-overlay">
+                <a href="#" class="project-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="https://github.com/ayan417" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Web Development</span>
+              <h3>Responsive Landing Page</h3>
+              <p>HTML5 · CSS3 · Bootstrap 5 · JavaScript — a clean multi-section landing page with a fully responsive layout.</p>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card reveal-up" style="--delay:0.15s">
+            <div class="project-image">
+              <img src="https://placehold.co/600x420/111111/7c3aed?text=Graphic+Design&font=poppins" alt="Graphic design projects preview" loading="lazy" width="600" height="420" />
+              <div class="project-overlay">
+                <a href="#" class="project-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Work</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Graphic Design</span>
+              <h3>Graphic Design Projects</h3>
+              <p>Logos · Brand Identity · Social Media Posts · Business Cards designed for a range of clients.</p>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card reveal-up" style="--delay:0.2s">
+            <div class="project-image">
+              <img src="https://placehold.co/600x420/111111/00E5FF?text=Video+Editing&font=poppins" alt="Video editing projects preview" loading="lazy" width="600" height="420" />
+              <div class="project-overlay">
+                <a href="#" class="project-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Work</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Video Editing</span>
+              <h3>Video Editing Projects</h3>
+              <p>YouTube Videos · Reels · Promotional Videos edited for digital and educational platforms.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION SECTION ============ -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="section-eyebrow">Background</p>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline reveal-up">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-status">Currently Enrolled</span>
+              <h3>Web &amp; App Development</h3>
+              <p class="timeline-org">Saylani Mass IT Training (SMIT) · January 2026 – Present · 1 Year Program</p>
+              <p>Professional training programme covering web and app development, building on my self-driven front-end learning.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-status">Currently Studying (Second Year)</span>
+              <h3>Intermediate — Computer Science</h3>
+              <p class="timeline-org">Government Degree Boys College, Gulistan-e-Johar, Karachi · 2025 – Present</p>
+              <p>Building a strong foundation in programming logic, computer fundamentals and problem solving, alongside hands-on freelance work in web, design and video.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-status">Completed</span>
+              <h3>Matriculation</h3>
+              <p class="timeline-org">Karachi Public School</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-title">Let's Create Something <span class="gradient-text">Great Together</span></h2>
+          <p class="section-subtitle">Have a project in mind? I'd love to hear about it.</p>
+
+          <div class="contact-details">
+            <a href="tel:+923122988995" class="contact-detail-item magnetic">
+              <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+              <div>
+                <span class="info-label">Phone</span>
+                <span class="info-value">+92 312 2988995</span>
+              </div>
+            </a>
+            <a href="mailto:shahsyedayanhussan@gmail.com" class="contact-detail-item magnetic">
+              <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value">shahsyedayanhussan@gmail.com</span>
+              </div>
+            </a>
+            <div class="contact-detail-item">
+              <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">Karachi, Pakistan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/ayan417" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="social-icon magnetic"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/syed-ayan-hussain-shah-092797372/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="social-icon magnetic"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-up glass-card" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Muhammad Ali" required autocomplete="name" />
+              <span class="form-error" data-error-for="name"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+              <span class="form-error" data-error-for="email"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project inquiry" required />
+            <span class="form-error" data-error-for="subject"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            <span class="form-error" data-error-for="message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full magnetic">
+            <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="logo">Syed<span class="accent-text">Ayan</span></a>
+
+      <div class="footer-socials">
+        <a href="https://github.com/ayan417" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="social-icon magnetic"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/syed-ayan-hussain-shah-092797372/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="social-icon magnetic"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="year"></span> Syed Ayan Hussain Shah. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top magnetic" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
